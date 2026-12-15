@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Taimoor | Software Engineering Student</title>
+  <meta name="description" content="Portfolio of Muhammad Taimoor, a BS Software Engineering student at NUML: projects, problem solving and contact." />
+  <meta property="og:title" content="Muhammad Taimoor | Portfolio" />
+  <meta property="og:description" content="Software Engineering student at NUML. Projects, problem solving and contact." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://m-taimoor12.github.io/" />
+  <meta name="theme-color" content="#0b0f17" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://api.github.com" />
+  <script>
+    // Apply the saved or system theme before paint to avoid a flash.
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Home"><span class="brand-mark">MT</span><span class="brand-name">Muhammad Taimoor</span></a>
+      <nav aria-label="Main">
+        <button class="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul id="nav-links" class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#problem-solving">Problem Solving</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark and light theme" title="Toggle theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Hi, I'm</p>
+        <h1 class="hero-title">Muhammad Taimoor</h1>
+        <p class="hero-role">Software Engineering Student <span class="dot">·</span> NUML</p>
+        <p class="hero-text">I build practical software and sharpen my fundamentals through data structures, algorithms and hands-on projects.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#projects">View projects</a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </div>
+        <ul class="hero-social" aria-label="Profiles">
+          <li><a href="https://github.com/m-taimoor12" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.7 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+          </a></li>
+          <li><a href="https://www.linkedin.com/in/muhammad-taimoor-75a3a9352" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          </a></li>
+        </ul>
+      </div>
+      <div class="hero-glow" aria-hidden="true"></div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div>
+          <h2 class="section-title"><span class="num">01</span> About me</h2>
+          <p>I'm Muhammad Taimoor, a BS Software Engineering student at the National University of Modern Languages (NUML). I enjoy turning ideas into working software and understanding how things work under the hood.</p>
+          <p>Most of my learning happens by building: small apps and tools, and a growing collection of solved problems in Python and C++ covering arrays, strings, recursion, sorting, linked lists and dynamic programming. I'm always looking to learn new technologies and write cleaner, more efficient code.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Education</dt><dd>BS Software Engineering<br /><span class="muted">NUML</span></dd></div>
+          <div><dt>Focus</dt><dd>Software development, DSA</dd></div>
+          <div><dt>Public repos</dt><dd id="repo-count">–</dd></div>
+          <div><dt>Problems solved</dt><dd>29+ <span class="muted">(Python &amp; C++)</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title"><span class="num">02</span> Skills</h2>
+        <p class="section-lead">Taken from the code in my repositories. The language bar updates automatically as I add projects.</p>
+        <div class="skills-grid">
+          <div class="card skill-card">
+            <h3>Languages</h3>
+            <ul class="chips" id="skill-languages">
+              <li>Python</li><li>C++</li><li>JavaScript</li><li>HTML</li><li>CSS</li>
+            </ul>
+          </div>
+          <div class="card skill-card">
+            <h3>Computer science</h3>
+            <ul class="chips">
+              <li>Data Structures</li><li>Algorithms</li><li>Recursion</li><li>Sorting &amp; Searching</li><li>Dynamic Programming</li><li>Complexity Analysis</li>
+            </ul>
+          </div>
+          <div class="card skill-card">
+            <h3>Tools &amp; practices</h3>
+            <ul class="chips" id="skill-tools">
+              <li>Git</li><li>GitHub</li><li>GitHub Actions</li><li>GitHub Pages</li><li>Unit Testing</li><li>Responsive Design</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card lang-card">
+          <h3>Languages across my repositories</h3>
+          <div class="lang-bar" id="lang-bar" role="img" aria-label="Language breakdown"></div>
+          <ul class="lang-legend" id="lang-legend"><li class="muted">Loading…</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title"><span class="num">03</span> Projects</h2>
+          <a class="link-arrow" href="https://github.com/m-taimoor12?tab=repositories" target="_blank" rel="noopener">All repositories →</a>
+        </div>
+        <p class="section-lead">Loaded live from GitHub, so new projects show up here as soon as they're pushed.</p>
+        <div class="filters" id="filters" role="tablist" aria-label="Filter projects by language"></div>
+        <div class="projects-grid" id="projects-grid" aria-live="polite">
+          <div class="card project-card skeleton"></div>
+          <div class="card project-card skeleton"></div>
+          <div class="card project-card skeleton"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problem solving -->
+    <section id="problem-solving" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title"><span class="num">04</span> Problem Solving</h2>
+        <div class="ps-card card">
+          <div class="ps-main">
+            <h3><a href="https://github.com/m-taimoor12/problem-solving" target="_blank" rel="noopener">problem-solving</a></h3>
+            <p id="ps-desc">29 classic problems solved in both Python and C++, each with complexity analysis and tests that run on GitHub Actions.</p>
+            <ul class="chips small" id="ps-topics">
+              <li>Arrays</li><li>Strings</li><li>Recursion</li><li>Sorting &amp; Searching</li><li>Math</li><li>Linked Lists</li><li>Stacks &amp; Queues</li><li>Dynamic Programming</li><li>Patterns</li>
+            </ul>
+            <div class="ps-actions">
+              <a class="btn btn-primary" href="https://github.com/m-taimoor12/problem-solving" target="_blank" rel="noopener">Browse solutions</a>
+              <a class="btn btn-ghost" href="https://github.com/m-taimoor12/problem-solving/actions" target="_blank" rel="noopener">See test runs</a>
+            </div>
+          </div>
+          <dl class="ps-stats">
+            <div><dt>29</dt><dd>Problems</dd></div>
+            <div><dt>2</dt><dd>Languages</dd></div>
+            <div><dt>58</dt><dd>Solutions</dd></div>
+            <div><dt>8</dt><dd>Topics</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container contact">
+        <h2 class="section-title"><span class="num">05</span> Contact</h2>
+        <p class="section-lead">Open to internships, collaborations and interesting projects. The best way to reach me is on LinkedIn.</p>
+        <div class="contact-links">
+          <a class="card contact-card" href="https://www.linkedin.com/in/muhammad-taimoor-75a3a9352" target="_blank" rel="noopener">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">muhammad-taimoor-75a3a9352</span>
+          </a>
+          <a class="card contact-card" href="https://github.com/m-taimoor12" target="_blank" rel="noopener">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">@m-taimoor12</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Muhammad Taimoor</p>
+      <a href="#top" class="link-arrow">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
