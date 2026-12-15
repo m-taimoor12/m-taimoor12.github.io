@@ -7,6 +7,8 @@
   // Repos that have their own section or are this site itself.
   var HIDDEN = [USER + '.github.io', USER, 'problem-solving'];
   var CACHE_MS = 15 * 60 * 1000;
+  // Personal repos that never appear anywhere on the site (projects, counts, languages).
+  var EXCLUDE = /birthday/i;
 
   var LANG_COLORS = {
     'Python': '#3572A5', 'C++': '#f34b7d', 'C': '#555555', 'JavaScript': '#f1e05a', 'TypeScript': '#3178c6',
@@ -231,7 +233,7 @@
   cachedJson(API + '/users/' + USER + '/repos?per_page=100&sort=pushed', CACHE_MS)
     .then(function (repos) {
       if (!Array.isArray(repos)) throw new Error('Unexpected response');
-      var pub = repos.filter(function (r) { return !r.fork && !r.private && !r.archived; });
+      var pub = repos.filter(function (r) { return !r.fork && !r.private && !r.archived && !EXCLUDE.test(r.name); });
 
       $('#repo-count').textContent = pub.length;
 
