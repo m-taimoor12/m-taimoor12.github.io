@@ -125,6 +125,38 @@ nav { margin-left: auto; }
   filter: blur(40px); opacity: .55; pointer-events: none;
 }
 
+/* Hero photo, blended into the page */
+.hero-inner { display: grid; grid-template-columns: 1.25fr 1fr; align-items: center; gap: clamp(2rem, 5vw, 4rem); }
+.hero-photo { margin: 0; position: relative; justify-self: center; width: min(100%, 400px); }
+.hero-photo::before {
+  /* soft accent glow behind the portrait */
+  content: ""; position: absolute; inset: 8% -6% 4%; z-index: -1; border-radius: 50%;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--accent) 45%, transparent), color-mix(in srgb, var(--accent-2) 25%, transparent) 60%, transparent);
+  filter: blur(36px); opacity: .9;
+}
+.hero-photo-frame {
+  position: relative; aspect-ratio: 3 / 4; overflow: hidden;
+  border-radius: 0;
+  /* edges and bottom melt into the background */
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 10%, #000 62%, transparent 98%), radial-gradient(ellipse 50% 60% at 50% 38%, #000 62%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 10%, #000 62%, transparent 98%), radial-gradient(ellipse 50% 60% at 50% 38%, #000 62%, transparent 100%);
+  mask-composite: intersect;
+}
+.hero-photo-frame img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; display: block; }
+.hero-photo-frame::after {
+  /* theme-coloured tint so the photo sits in the palette */
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--accent-2) 30%, transparent), transparent 45%, color-mix(in srgb, var(--accent) 22%, transparent) 75%, var(--bg));
+  mix-blend-mode: soft-light;
+}
+[data-theme="dark"] .hero-photo-frame img { filter: brightness(.82) contrast(1.08) saturate(.9); }
+[data-theme="dark"] .hero-photo-frame::after { mix-blend-mode: normal; background: radial-gradient(ellipse 70% 80% at 50% 34%, transparent 40%, color-mix(in srgb, var(--bg) 75%, transparent) 100%), linear-gradient(165deg, color-mix(in srgb, var(--accent-2) 22%, transparent), transparent 50%, color-mix(in srgb, var(--accent) 14%, transparent) 80%, var(--bg)); }
+@media (max-width: 860px) {
+  .hero-inner { grid-template-columns: 1fr; }
+  .hero-photo { order: -1; width: min(70%, 280px); justify-self: start; margin-bottom: -1rem; }
+}
+
 /* Buttons */
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: .4rem;
