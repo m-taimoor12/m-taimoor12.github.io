@@ -12,7 +12,7 @@
   <meta name="theme-color" content="#0b0f17" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://api.github.com" />
-  <link rel="preload" as="image" href="assets/taimoor.webp" type="image/webp" />
+  <link rel="preload" as="image" href="assets/taimoor-cutout.webp" type="image/webp" />
   <meta property="og:image" content="https://m-taimoor12.github.io/assets/taimoor.jpg" />
   <script>
     // Apply the saved or system theme before paint to avoid a flash.
@@ -22,7 +22,7 @@
       document.documentElement.setAttribute('data-theme', t);
     })();
   </script>
-  <link rel="stylesheet" href="style.css?v=7" />
+  <link rel="stylesheet" href="style.css?v=8" />
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -73,12 +73,10 @@
         </ul>
         </div>
         <figure class="hero-photo">
-          <div class="hero-photo-frame">
-            <picture>
-              <source srcset="assets/taimoor.webp" type="image/webp" />
-              <img src="assets/taimoor.jpg" alt="Portrait of Muhammad Taimoor in a navy double-breasted suit" width="600" height="800" fetchpriority="high" />
-            </picture>
-          </div>
+          <picture>
+            <source srcset="assets/taimoor-cutout.webp" type="image/webp" />
+            <img src="assets/taimoor-cutout.png" alt="Portrait of Muhammad Taimoor in a navy double-breasted suit" width="528" height="800" fetchpriority="high" />
+          </picture>
         </figure>
       </div>
       <div class="hero-glow" aria-hidden="true"></div>
@@ -255,6 +253,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=7" defer></script>
+  <script src="script.js?v=8" defer></script>
 </body>
 </html>
