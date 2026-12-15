@@ -237,6 +237,7 @@
 
       var ps = pub.filter(function (r) { return r.name === 'problem-solving'; })[0];
       if (ps && ps.description) $('#ps-desc').textContent = ps.description;
+      if (ps && safeUrl(ps.homepage)) $('#ps-demo').href = safeUrl(ps.homepage);
 
       allProjects = pub.filter(function (r) { return HIDDEN.indexOf(r.name) === -1; })
         .sort(function (a, b) {
