@@ -35,6 +35,7 @@
         <ul id="nav-links" class="nav-links">
           <li><a href="#about">About</a></li>
           <li><a href="#skills">Skills</a></li>
+          <li><a href="#fyp">FYP</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#problem-solving">Problem Solving</a></li>
           <li><a href="#contact">Contact</a></li>
@@ -77,11 +78,13 @@
         <div>
           <h2 class="section-title"><span class="num">01</span> About me</h2>
           <p>I'm Muhammad Taimoor, a BS Software Engineering student at the National University of Modern Languages (NUML). I enjoy turning ideas into working software and understanding how things work under the hood.</p>
+          <p>For my final year project I built <a href="#fyp">Voyage AI</a>, an AI-powered travel planner with a Flutter mobile app, a FastAPI backend and a Next.js admin panel.</p>
           <p>Most of my learning happens by building: small apps and tools, and a growing collection of solved problems in Python and C++ covering arrays, strings, recursion, sorting, linked lists and dynamic programming. I'm always looking to learn new technologies and write cleaner, more efficient code.</p>
         </div>
         <dl class="facts">
           <div><dt>Education</dt><dd>BS Software Engineering<br /><span class="muted">NUML</span></dd></div>
-          <div><dt>Focus</dt><dd>Software development, DSA</dd></div>
+          <div><dt>Final year project</dt><dd>Voyage AI <span class="muted">(AI travel planner)</span></dd></div>
+          <div><dt>Focus</dt><dd>Mobile &amp; web development, DSA</dd></div>
           <div><dt>Public repos</dt><dd id="repo-count">–</dd></div>
           <div><dt>Problems solved</dt><dd>29+ <span class="muted">(Python &amp; C++)</span></dd></div>
         </dl>
@@ -97,7 +100,7 @@
           <div class="card skill-card">
             <h3>Languages &amp; frameworks</h3>
             <ul class="chips" id="skill-languages">
-              <li>Python</li><li>C++</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>React</li><li>Vite</li>
+              <li>Python</li><li>C++</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>React</li><li>Vite</li><li>TypeScript</li><li>Dart</li><li>Flutter</li><li>FastAPI</li><li>Next.js</li><li>Tailwind CSS</li>
             </ul>
           </div>
           <div class="card skill-card">
@@ -109,7 +112,7 @@
           <div class="card skill-card">
             <h3>Tools &amp; practices</h3>
             <ul class="chips" id="skill-tools">
-              <li>Git</li><li>GitHub</li><li>GitHub Actions</li><li>GitHub Pages</li><li>REST APIs</li><li>LocalStorage</li><li>Unit Testing</li><li>Responsive Design</li>
+              <li>Git</li><li>GitHub</li><li>GitHub Actions</li><li>GitHub Pages</li><li>REST APIs</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>Firebase Auth</li><li>Google Maps API</li><li>LLM APIs</li><li>Render</li><li>LocalStorage</li><li>Unit Testing</li><li>Responsive Design</li>
             </ul>
           </div>
         </div>
@@ -121,11 +124,60 @@
       </div>
     </section>
 
+    <!-- Final Year Project (source is private, so no code links) -->
+    <section id="fyp" class="section">
+      <div class="container">
+        <h2 class="section-title"><span class="num">03</span> Final Year Project</h2>
+        <article class="card fyp-card">
+          <div class="fyp-head">
+            <div>
+              <p class="fyp-kicker">BS Software Engineering · NUML</p>
+              <h3>Voyage AI</h3>
+              <p class="fyp-tag">An AI-powered, budget-friendly travel planner for trips to northern Pakistan.</p>
+            </div>
+            <span class="badge badge-lock" title="The source code is private">🔒 Source code private</span>
+          </div>
+          <p class="fyp-text">Travellers enter a destination, dates and budget, and Voyage AI builds a day-by-day itinerary. The plan is checked against real costs, covering stays, transport, fuel and weather, and comes with a full cost breakdown. Users can refine the plan by chatting with the AI assistant in English, Urdu or Roman Urdu, then follow the trip on a live GPS map.</p>
+
+          <div class="fyp-parts">
+            <div class="fyp-part">
+              <span class="fyp-icon" aria-hidden="true">📱</span>
+              <h4>Mobile app</h4>
+              <p>Flutter app for travellers: trip planner, AI chat, live trip tracker map, offline saved plans and multilingual replies.</p>
+              <ul class="chips small"><li>Flutter</li><li>Dart</li><li>Firebase Auth</li><li>Google Maps</li></ul>
+            </div>
+            <div class="fyp-part">
+              <span class="fyp-icon" aria-hidden="true">⚙️</span>
+              <h4>Backend &amp; AI</h4>
+              <p>REST API with the AI Trip Architect: the code gathers listings, costs, routes and weather, and the LLM only chooses from that real data.</p>
+              <ul class="chips small"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>LLMs</li></ul>
+            </div>
+            <div class="fyp-part">
+              <span class="fyp-icon" aria-hidden="true">🛡️</span>
+              <h4>Admin panel</h4>
+              <p>Web dashboard for users, role approvals, listing moderation, support tickets, alerts and AI usage quotas.</p>
+              <ul class="chips small"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind</li></ul>
+            </div>
+          </div>
+
+          <h4 class="fyp-sub">Highlights</h4>
+          <ul class="fyp-list">
+            <li><b>AI Trip Architect:</b> budget-checked itineraries with a cost breakdown and a clear message when the budget is too low</li>
+            <li><b>AI assistant chat</b> that edits the same trip ("make the hotel cheaper") and replies in English, اردو or Roman Urdu</li>
+            <li><b>Live trip tracker:</b> road route, distance and time, plus a navigation-style follow mode using the phone's GPS</li>
+            <li><b>Weather and fuel cost</b> built into every plan, with fallbacks when a service is down</li>
+            <li><b>Works offline:</b> recent AI plans are saved on the device</li>
+            <li><b>Tested:</b> 300 Flutter widget and unit tests plus backend integration tests; the API is deployed to the cloud</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
     <!-- Projects -->
     <section id="projects" class="section">
       <div class="container">
         <div class="section-head">
-          <h2 class="section-title"><span class="num">03</span> Projects</h2>
+          <h2 class="section-title"><span class="num">04</span> Projects</h2>
           <a class="link-arrow" href="https://github.com/m-taimoor12?tab=repositories" target="_blank" rel="noopener">All repositories →</a>
         </div>
         <p class="section-lead">Loaded live from GitHub, so new projects show up here as soon as they're pushed.</p>
@@ -141,7 +193,7 @@
     <!-- Problem solving -->
     <section id="problem-solving" class="section section-alt">
       <div class="container">
-        <h2 class="section-title"><span class="num">04</span> Problem Solving</h2>
+        <h2 class="section-title"><span class="num">05</span> Problem Solving</h2>
         <div class="ps-card card">
           <div class="ps-main">
             <h3><a href="https://github.com/m-taimoor12/problem-solving" target="_blank" rel="noopener">problem-solving</a></h3>
@@ -168,7 +220,7 @@
     <!-- Contact -->
     <section id="contact" class="section">
       <div class="container contact">
-        <h2 class="section-title"><span class="num">05</span> Contact</h2>
+        <h2 class="section-title"><span class="num">06</span> Contact</h2>
         <p class="section-lead">Open to internships, collaborations and interesting projects. The best way to reach me is on LinkedIn.</p>
         <div class="contact-links">
           <a class="card contact-card" href="https://www.linkedin.com/in/muhammad-taimoor-75a3a9352" target="_blank" rel="noopener">
